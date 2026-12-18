@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>فيت كوتش (FitCoach) | طريقك للرشاقة</title>
+    <title>فيت كوتش (Ayham Ghareeb) | طريقك للرشاقة</title>
     <!-- تحميل خط Cairo من Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -93,7 +93,7 @@
                     <div>
                         <h1 class="text-xl font-extrabold text-white tracking-tight flex items-center gap-1.5">
                             برنامج الكوتش
-                            <span class="text-xs font-bold bg-brand-500/20 text-brand-400 border border-brand-500/30 px-2 py-0.5 rounded-full">FitCoach</span>
+                            <span class="text-xs font-bold bg-brand-500/20 text-brand-400 border border-brand-500/30 px-2 py-0.5 rounded-full">Ayham Ghareeb</span>
                         </h1>
                         <p class="text-xs text-slate-400 mt-0.5 font-medium">طريقك للرشاقة وبناء جسم رياضي متناسق</p>
                     </div>
@@ -612,7 +612,7 @@
         // ==========================================
         function getSavedProgress() {
             try {
-                return JSON.parse(localStorage.getItem('fitcoach_progress') || '{}');
+                return JSON.parse(localStorage.getItem('Ayham Ghareeb_progress') || '{}');
             } catch {
                 return {};
             }
@@ -621,7 +621,7 @@
         function saveExerciseState(exerciseId, isChecked) {
             const progress = getSavedProgress();
             progress[exerciseId] = isChecked;
-            localStorage.setItem('fitcoach_progress', JSON.stringify(progress));
+            localStorage.setItem('Ayham Ghareeb_progress', JSON.stringify(progress));
             updateDailyProgressBar();
         }
 
@@ -695,7 +695,7 @@
             workoutPlan[currentDay].exercises.forEach(ex => {
                 delete progress[ex.id];
             });
-            localStorage.setItem('fitcoach_progress', JSON.stringify(progress));
+            localStorage.setItem('Ayham Ghareeb_progress', JSON.stringify(progress));
             renderExercises();
             showToast(`تم إعادة تعيين تمارين يوم ${currentDay}`);
         }
@@ -737,7 +737,7 @@
         // 4. إرسال النتائج عبر واتساب
         // ==========================================
         function sendResultsToCoach() {
-            let message = "مرحباً كوتش! أود طلب خطة تدريب وتغذية مخصصة لي عبر برنامج FitCoach.";
+            let message = "مرحباً كوتش! أود طلب خطة تدريب وتغذية مخصصة لي عبر برنامج Ayham Ghareeb.";
             if (lastCalculation) {
                 message += `\n\nنتيجة حاسبة السعرات الخاصة بي:\n` +
                     `- العمر: ${lastCalculation.age} | الوزن: ${lastCalculation.weight} كغ | الطول: ${lastCalculation.height} سم\n` +
